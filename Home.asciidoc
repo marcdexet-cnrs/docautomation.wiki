@@ -42,3 +42,5 @@ dblatex uses a flow with XSL and custom latex commands.
 === Tables
 
 Dblatex has a very good support of tables. Pandoc has a poor support of tables, customization has to be done with _filters_. It could be the point.
+
+See https://stackoverflow.com/questions/34073615/how-to-control-tables-in-pandoc-generated-latex
