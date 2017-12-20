@@ -17,3 +17,8 @@ cf. https://trends.google.fr/trends/explore?date=today%205-y&q=pandoc,dblatex
 Pandoc use an Abstract Source Tree concept to manipulate document pieces. It's a kind of pivot element.
 
 Dblatex just does conversion through XSL transformation.
+
+
+=== Tables
+
+Dblatex has a very good support of tables. Pandoc has a poor suppirt of tables. It could be the point.
