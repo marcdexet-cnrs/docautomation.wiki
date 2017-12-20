@@ -9,16 +9,36 @@ If you're considering usage of pandoc, that's not a real topic.
 === Reliance
 
 Pandoc has a large community (but a large scope too), Dblatex is more discrete.
+Pandoc is written is haskell but filters can be written in to python.
+Dblatex is a python library (but still in 2.x).
 
 cf. https://trends.google.fr/trends/explore?date=today%205-y&q=pandoc,dblatex
 
 === Concepts
 
-Pandoc use an Abstract Source Tree concept to manipulate document pieces. It's a kind of pivot element.
+[NOTE]
+====
+It's better to use asciidoctor transformation to convert from .adoc to docbook
+
+ asciidoc: doc.adoc -> doc.xml 
+
+====
+
+Pandoc use an AST (Abstract Source Tree) concept to manipulate document pieces. It's a kind of pivot element.
 
 Dblatex just does conversion through XSL transformation.
+
+Pandoc uses a flow with intermediary filters as
+
+ 
+ pandoc: .xml -> AST -> filters -> .latex -> .pdf
+
+dblatex uses a flow with XSL and custom latex commands. 
+
+ dblatex: doc.xml -(XSL)-> .latex -> post-processing -> .pdf
+ 
 
 
 === Tables
 
-Dblatex has a very good support of tables. Pandoc has a poor suppirt of tables. It could be the point.
+Dblatex has a very good support of tables. Pandoc has a poor support of tables, customization has to be done with _filters_. It could be the point.
