@@ -1,0 +1,19 @@
+= What about tooling
+
+== Asciidoc vs reStructuredText
+
+If you're considering usage of pandoc, that's not a real topic.
+
+== Pandoc vs Dblatex
+
+=== Reliance
+
+Pandoc has a large community (but a large scope too), Dblatex is more discrete.
+
+cf. https://trends.google.fr/trends/explore?date=today%205-y&q=pandoc,dblatex
+
+=== Concepts
+
+Pandoc use an Abstract Source Tree concept to manipulate document pieces. It's a kind of pivot element.
+
+Dblatex just does conversion through XSL transformation.
